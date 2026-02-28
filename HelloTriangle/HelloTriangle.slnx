@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HelloTriangle/HelloTriangle.vcxproj" Id="e40c1801-bd81-404b-b092-852318994000" />
+</Solution>

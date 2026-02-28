@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Diatama\\Documents\\2026\\learnOpenGL\\HelloTriangle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E40C1801-BD81-404B-B092-852318994000}|HelloTriangle\\HelloTriangle.vcxproj|C:\\Users\\Diatama\\Documents\\2026\\learnOpenGL\\HelloTriangle\\HelloTriangle\\HelloTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E40C1801-BD81-404B-B092-852318994000}|HelloTriangle\\HelloTriangle.vcxproj|solutionrelative:HelloTriangle\\HelloTriangle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HelloTriangle.cpp",
+              "DocumentMoniker": "C:\\Users\\Diatama\\Documents\\2026\\learnOpenGL\\HelloTriangle\\HelloTriangle\\HelloTriangle.cpp",
+              "RelativeDocumentMoniker": "HelloTriangle\\HelloTriangle.cpp",
+              "ToolTip": "C:\\Users\\Diatama\\Documents\\2026\\learnOpenGL\\HelloTriangle\\HelloTriangle\\HelloTriangle.cpp*",
+              "RelativeToolTip": "HelloTriangle\\HelloTriangle.cpp*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAHEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-22T08:13:44.493Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

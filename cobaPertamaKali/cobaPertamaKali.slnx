@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cobaOpenGL/cobaOpenGL.vcxproj" Id="ec3e81b6-8e41-4a54-b280-3bd753f0afbd" />
+</Solution>
